@@ -1,0 +1,1121 @@
+Using device: cuda
+Loading NetCDF file: datasets/sst/sst.mnmean.nc...
+Original grid dimensions: T=494, Lat=180, Lon=360
+Total nodes on full grid: 64800
+Randomly sampling 200 nodes from the grid...
+Data extraction and sampling complete.
+Proceeding with N=200 sampled nodes.
+Building 5-NN graph for 200 nodes...
+Calculated sigma: 17.3442
+Symmetrizing matrix...
+Sparse adjacency matrix 'W' created successfully.
+Adding noise for target SNR: 12.42 dB
+Creating data samples...
+Data ready: 340 train, 69 val, 70 test samples.
+
+--- Training for Graph Shift Operator: A ---
+Model Initialized. Learnable parameters (per layer):
+  alpha (initial): 0.5
+  beta (initial): 0.5
+  H shape: torch.Size([200, 6])
+Epoch [10/500], Train Loss: 7.1411, Val Loss: 7.0858
+Epoch [20/500], Train Loss: 4.5309, Val Loss: 4.6071
+Epoch [30/500], Train Loss: 3.4059, Val Loss: 3.5275
+Epoch [40/500], Train Loss: 2.8813, Val Loss: 2.9997
+Epoch [50/500], Train Loss: 2.5793, Val Loss: 2.6956
+Epoch [60/500], Train Loss: 2.3794, Val Loss: 2.4947
+Epoch [70/500], Train Loss: 2.2396, Val Loss: 2.3603
+Epoch [80/500], Train Loss: 2.1453, Val Loss: 2.2532
+Epoch [90/500], Train Loss: 2.0683, Val Loss: 2.1746
+Epoch [100/500], Train Loss: 2.0182, Val Loss: 2.1064
+Epoch [110/500], Train Loss: 1.9678, Val Loss: 2.0641
+Epoch [120/500], Train Loss: 1.9243, Val Loss: 2.0148
+Epoch [130/500], Train Loss: 1.8937, Val Loss: 1.9899
+Epoch [140/500], Train Loss: 1.8622, Val Loss: 1.9557
+Epoch [150/500], Train Loss: 1.8427, Val Loss: 1.9380
+Epoch [160/500], Train Loss: 1.8261, Val Loss: 1.9160
+Epoch [170/500], Train Loss: 1.8062, Val Loss: 1.9016
+Epoch [180/500], Train Loss: 1.7875, Val Loss: 1.8789
+Epoch [190/500], Train Loss: 1.7782, Val Loss: 1.8670
+Epoch [200/500], Train Loss: 1.7667, Val Loss: 1.8559
+Epoch [210/500], Train Loss: 1.7524, Val Loss: 1.8500
+Epoch [220/500], Train Loss: 1.7462, Val Loss: 1.8435
+Epoch [230/500], Train Loss: 1.7316, Val Loss: 1.8302
+Epoch [240/500], Train Loss: 1.7257, Val Loss: 1.8225
+Epoch [250/500], Train Loss: 1.7158, Val Loss: 1.8153
+Epoch [260/500], Train Loss: 1.7084, Val Loss: 1.8075
+Epoch [270/500], Train Loss: 1.7053, Val Loss: 1.8082
+Epoch [280/500], Train Loss: 1.6995, Val Loss: 1.7988
+Epoch [290/500], Train Loss: 1.6923, Val Loss: 1.7922
+Epoch [300/500], Train Loss: 1.6884, Val Loss: 1.7921
+Epoch [310/500], Train Loss: 1.6828, Val Loss: 1.7863
+Epoch [320/500], Train Loss: 1.6748, Val Loss: 1.7771
+Epoch [330/500], Train Loss: 1.6705, Val Loss: 1.7719
+Epoch [340/500], Train Loss: 1.6663, Val Loss: 1.7664
+Epoch [350/500], Train Loss: 1.6661, Val Loss: 1.7717
+Epoch [360/500], Train Loss: 1.6575, Val Loss: 1.7606
+Epoch [370/500], Train Loss: 1.6546, Val Loss: 1.7584
+Epoch [380/500], Train Loss: 1.6469, Val Loss: 1.7589
+Epoch [390/500], Train Loss: 1.6444, Val Loss: 1.7526
+Epoch [400/500], Train Loss: 1.6397, Val Loss: 1.7504
+Epoch [410/500], Train Loss: 1.6435, Val Loss: 1.7452
+Epoch [420/500], Train Loss: 1.6409, Val Loss: 1.7464
+Epoch [430/500], Train Loss: 1.6331, Val Loss: 1.7395
+Epoch [440/500], Train Loss: 1.6295, Val Loss: 1.7353
+Epoch [450/500], Train Loss: 1.6291, Val Loss: 1.7388
+Epoch [460/500], Train Loss: 1.6228, Val Loss: 1.7301
+Epoch [470/500], Train Loss: 1.6200, Val Loss: 1.7288
+Epoch [480/500], Train Loss: 1.6143, Val Loss: 1.7322
+Epoch [490/500], Train Loss: 1.6175, Val Loss: 1.7243
+Epoch [500/500], Train Loss: 1.6152, Val Loss: 1.7189
+Training finished.
+--- Evaluating model for A on Test Set ---
+**************************************************
+*** Final Test SNR for A: 22.51 dB ***
+**************************************************
+
+--- Training for Graph Shift Operator: D ---
+Model Initialized. Learnable parameters (per layer):
+  alpha (initial): 0.5
+  beta (initial): 0.5
+  H shape: torch.Size([200, 6])
+Epoch [10/500], Train Loss: 7.8573, Val Loss: 7.8649
+Epoch [20/500], Train Loss: 5.7666, Val Loss: 5.9222
+Epoch [30/500], Train Loss: 4.9579, Val Loss: 5.1639
+Epoch [40/500], Train Loss: 4.6038, Val Loss: 4.8179
+Epoch [50/500], Train Loss: 4.4136, Val Loss: 4.6530
+Epoch [60/500], Train Loss: 4.3182, Val Loss: 4.5609
+Epoch [70/500], Train Loss: 4.2537, Val Loss: 4.4916
+Epoch [80/500], Train Loss: 4.2169, Val Loss: 4.4496
+Epoch [90/500], Train Loss: 4.1808, Val Loss: 4.4188
+Epoch [100/500], Train Loss: 4.1719, Val Loss: 4.4065
+Epoch [110/500], Train Loss: 4.1661, Val Loss: 4.3833
+Epoch [120/500], Train Loss: 4.1353, Val Loss: 4.3744
+Epoch [130/500], Train Loss: 4.1245, Val Loss: 4.3578
+Epoch [140/500], Train Loss: 4.1169, Val Loss: 4.3430
+Epoch [150/500], Train Loss: 4.0942, Val Loss: 4.3432
+Epoch [160/500], Train Loss: 4.0909, Val Loss: 4.3240
+Epoch [170/500], Train Loss: 4.0934, Val Loss: 4.3172
+Epoch [180/500], Train Loss: 4.0757, Val Loss: 4.3088
+Epoch [190/500], Train Loss: 4.0729, Val Loss: 4.2940
+Epoch [200/500], Train Loss: 4.0492, Val Loss: 4.2915
+Epoch [210/500], Train Loss: 4.0507, Val Loss: 4.2874
+Epoch [220/500], Train Loss: 4.0407, Val Loss: 4.2777
+Epoch [230/500], Train Loss: 4.0473, Val Loss: 4.2786
+Epoch [240/500], Train Loss: 4.0416, Val Loss: 4.2765
+Epoch [250/500], Train Loss: 4.0341, Val Loss: 4.2665
+Epoch [260/500], Train Loss: 4.0294, Val Loss: 4.2607
+Epoch [270/500], Train Loss: 4.0378, Val Loss: 4.2559
+Epoch [280/500], Train Loss: 4.0208, Val Loss: 4.2492
+Epoch [290/500], Train Loss: 4.0152, Val Loss: 4.2513
+Epoch [300/500], Train Loss: 4.0182, Val Loss: 4.2449
+Epoch [310/500], Train Loss: 4.0009, Val Loss: 4.2335
+Epoch [320/500], Train Loss: 4.0038, Val Loss: 4.2315
+Epoch [330/500], Train Loss: 4.0097, Val Loss: 4.2274
+Epoch [340/500], Train Loss: 3.9943, Val Loss: 4.2281
+Epoch [350/500], Train Loss: 3.9981, Val Loss: 4.2202
+Epoch [360/500], Train Loss: 3.9956, Val Loss: 4.2247
+Epoch [370/500], Train Loss: 4.0042, Val Loss: 4.2220
+Epoch [380/500], Train Loss: 3.9973, Val Loss: 4.2134
+Epoch [390/500], Train Loss: 3.9899, Val Loss: 4.2201
+Epoch [400/500], Train Loss: 4.0055, Val Loss: 4.2137
+Epoch [410/500], Train Loss: 3.9749, Val Loss: 4.2132
+Epoch [420/500], Train Loss: 3.9859, Val Loss: 4.2153
+Epoch [430/500], Train Loss: 3.9862, Val Loss: 4.2069
+Epoch [440/500], Train Loss: 3.9807, Val Loss: 4.1975
+Epoch [450/500], Train Loss: 3.9809, Val Loss: 4.2087
+Epoch [460/500], Train Loss: 3.9887, Val Loss: 4.1978
+Epoch [470/500], Train Loss: 3.9758, Val Loss: 4.2058
+Epoch [480/500], Train Loss: 3.9716, Val Loss: 4.1941
+Epoch [490/500], Train Loss: 3.9760, Val Loss: 4.2003
+Epoch [500/500], Train Loss: 3.9862, Val Loss: 4.1979
+Training finished.
+--- Evaluating model for D on Test Set ---
+**************************************************
+*** Final Test SNR for D: 18.75 dB ***
+**************************************************
+
+--- Training for Graph Shift Operator: L ---
+Model Initialized. Learnable parameters (per layer):
+  alpha (initial): 0.5
+  beta (initial): 0.5
+  H shape: torch.Size([200, 6])
+Epoch [10/500], Train Loss: 6.7990, Val Loss: 6.7110
+Epoch [20/500], Train Loss: 4.4787, Val Loss: 4.4862
+Epoch [30/500], Train Loss: 3.2282, Val Loss: 3.2764
+Epoch [40/500], Train Loss: 2.6065, Val Loss: 2.6751
+Epoch [50/500], Train Loss: 2.2697, Val Loss: 2.3452
+Epoch [60/500], Train Loss: 2.0625, Val Loss: 2.1478
+Epoch [70/500], Train Loss: 1.9184, Val Loss: 2.0146
+Epoch [80/500], Train Loss: 1.8161, Val Loss: 1.9164
+Epoch [90/500], Train Loss: 1.7399, Val Loss: 1.8415
+Epoch [100/500], Train Loss: 1.6797, Val Loss: 1.7896
+Epoch [110/500], Train Loss: 1.6352, Val Loss: 1.7485
+Epoch [120/500], Train Loss: 1.5973, Val Loss: 1.7106
+Epoch [130/500], Train Loss: 1.5692, Val Loss: 1.6879
+Epoch [140/500], Train Loss: 1.5442, Val Loss: 1.6752
+Epoch [150/500], Train Loss: 1.5255, Val Loss: 1.6485
+Epoch [160/500], Train Loss: 1.5142, Val Loss: 1.6377
+Epoch [170/500], Train Loss: 1.4995, Val Loss: 1.6290
+Epoch [180/500], Train Loss: 1.4869, Val Loss: 1.6149
+Epoch [190/500], Train Loss: 1.4779, Val Loss: 1.6042
+Epoch [200/500], Train Loss: 1.4693, Val Loss: 1.6018
+Epoch [210/500], Train Loss: 1.4607, Val Loss: 1.5912
+Epoch [220/500], Train Loss: 1.4542, Val Loss: 1.5872
+Epoch [230/500], Train Loss: 1.4482, Val Loss: 1.5817
+Epoch [240/500], Train Loss: 1.4429, Val Loss: 1.5815
+Epoch [250/500], Train Loss: 1.4398, Val Loss: 1.5757
+Epoch [260/500], Train Loss: 1.4341, Val Loss: 1.5687
+Epoch [270/500], Train Loss: 1.4268, Val Loss: 1.5659
+Epoch [280/500], Train Loss: 1.4293, Val Loss: 1.5677
+Epoch [290/500], Train Loss: 1.4232, Val Loss: 1.5597
+Epoch [300/500], Train Loss: 1.4166, Val Loss: 1.5552
+Epoch [310/500], Train Loss: 1.4138, Val Loss: 1.5538
+Epoch [320/500], Train Loss: 1.4131, Val Loss: 1.5503
+Epoch [330/500], Train Loss: 1.4082, Val Loss: 1.5485
+Epoch [340/500], Train Loss: 1.4004, Val Loss: 1.5455
+Epoch [350/500], Train Loss: 1.4038, Val Loss: 1.5482
+Epoch [360/500], Train Loss: 1.3991, Val Loss: 1.5421
+Epoch [370/500], Train Loss: 1.3991, Val Loss: 1.5391
+Epoch [380/500], Train Loss: 1.3966, Val Loss: 1.5398
+Epoch [390/500], Train Loss: 1.3933, Val Loss: 1.5396
+Epoch [400/500], Train Loss: 1.3937, Val Loss: 1.5350
+Epoch [410/500], Train Loss: 1.3899, Val Loss: 1.5322
+Epoch [420/500], Train Loss: 1.3883, Val Loss: 1.5320
+Epoch [430/500], Train Loss: 1.3898, Val Loss: 1.5313
+Epoch [440/500], Train Loss: 1.3884, Val Loss: 1.5344
+Epoch [450/500], Train Loss: 1.3840, Val Loss: 1.5297
+Epoch [460/500], Train Loss: 1.3839, Val Loss: 1.5290
+Epoch [470/500], Train Loss: 1.3830, Val Loss: 1.5273
+Epoch [480/500], Train Loss: 1.3794, Val Loss: 1.5295
+Epoch [490/500], Train Loss: 1.3813, Val Loss: 1.5233
+Epoch [500/500], Train Loss: 1.3781, Val Loss: 1.5244
+Training finished.
+--- Evaluating model for L on Test Set ---
+**************************************************
+*** Final Test SNR for L: 23.20 dB ***
+**************************************************
+
+--- Training for Graph Shift Operator: Q_row_norm ---
+Model Initialized. Learnable parameters (per layer):
+  alpha (initial): 0.5
+  beta (initial): 0.5
+  H shape: torch.Size([200, 6])
+Epoch [10/500], Train Loss: 7.0154, Val Loss: 6.9256
+Epoch [20/500], Train Loss: 4.3099, Val Loss: 4.3101
+Epoch [30/500], Train Loss: 3.0556, Val Loss: 3.1080
+Epoch [40/500], Train Loss: 2.4552, Val Loss: 2.5239
+Epoch [50/500], Train Loss: 2.1230, Val Loss: 2.2059
+Epoch [60/500], Train Loss: 1.9161, Val Loss: 2.0076
+Epoch [70/500], Train Loss: 1.7782, Val Loss: 1.8733
+Epoch [80/500], Train Loss: 1.6816, Val Loss: 1.7815
+Epoch [90/500], Train Loss: 1.6079, Val Loss: 1.7107
+Epoch [100/500], Train Loss: 1.5514, Val Loss: 1.6582
+Epoch [110/500], Train Loss: 1.5114, Val Loss: 1.6135
+Epoch [120/500], Train Loss: 1.4770, Val Loss: 1.5826
+Epoch [130/500], Train Loss: 1.4436, Val Loss: 1.5492
+Epoch [140/500], Train Loss: 1.4183, Val Loss: 1.5238
+Epoch [150/500], Train Loss: 1.4020, Val Loss: 1.5058
+Epoch [160/500], Train Loss: 1.3792, Val Loss: 1.4830
+Epoch [170/500], Train Loss: 1.3598, Val Loss: 1.4705
+Epoch [180/500], Train Loss: 1.3469, Val Loss: 1.4532
+Epoch [190/500], Train Loss: 1.3319, Val Loss: 1.4370
+Epoch [200/500], Train Loss: 1.3210, Val Loss: 1.4326
+Epoch [210/500], Train Loss: 1.3090, Val Loss: 1.4168
+Epoch [220/500], Train Loss: 1.2969, Val Loss: 1.4110
+Epoch [230/500], Train Loss: 1.2925, Val Loss: 1.3920
+Epoch [240/500], Train Loss: 1.2785, Val Loss: 1.3919
+Epoch [250/500], Train Loss: 1.2710, Val Loss: 1.3839
+Epoch [260/500], Train Loss: 1.2626, Val Loss: 1.3753
+Epoch [270/500], Train Loss: 1.2591, Val Loss: 1.3622
+Epoch [280/500], Train Loss: 1.2516, Val Loss: 1.3584
+Epoch [290/500], Train Loss: 1.2459, Val Loss: 1.3509
+Epoch [300/500], Train Loss: 1.2382, Val Loss: 1.3489
+Epoch [310/500], Train Loss: 1.2384, Val Loss: 1.3458
+Epoch [320/500], Train Loss: 1.2301, Val Loss: 1.3403
+Epoch [330/500], Train Loss: 1.2284, Val Loss: 1.3355
+Epoch [340/500], Train Loss: 1.2240, Val Loss: 1.3341
+Epoch [350/500], Train Loss: 1.2153, Val Loss: 1.3355
+Epoch [360/500], Train Loss: 1.2129, Val Loss: 1.3274
+Epoch [370/500], Train Loss: 1.2104, Val Loss: 1.3278
+Epoch [380/500], Train Loss: 1.2059, Val Loss: 1.3164
+Epoch [390/500], Train Loss: 1.2068, Val Loss: 1.3186
+Epoch [400/500], Train Loss: 1.2000, Val Loss: 1.3121
+Epoch [410/500], Train Loss: 1.2009, Val Loss: 1.3249
+Epoch [420/500], Train Loss: 1.1967, Val Loss: 1.3146
+Epoch [430/500], Train Loss: 1.1944, Val Loss: 1.3116
+Epoch [440/500], Train Loss: 1.1960, Val Loss: 1.3105
+Epoch [450/500], Train Loss: 1.1939, Val Loss: 1.3104
+Epoch [460/500], Train Loss: 1.1911, Val Loss: 1.2979
+Epoch [470/500], Train Loss: 1.1910, Val Loss: 1.3058
+Epoch [480/500], Train Loss: 1.1884, Val Loss: 1.3009
+Epoch [490/500], Train Loss: 1.1869, Val Loss: 1.3043
+Epoch [500/500], Train Loss: 1.1828, Val Loss: 1.3009
+Training finished.
+--- Evaluating model for Q_row_norm on Test Set ---
+**************************************************
+*** Final Test SNR for Q_row_norm: 23.89 dB ***
+**************************************************
+
+--- Training for Graph Shift Operator: A_sym_norm ---
+Model Initialized. Learnable parameters (per layer):
+  alpha (initial): 0.5
+  beta (initial): 0.5
+  H shape: torch.Size([200, 6])
+Epoch [10/500], Train Loss: 7.0611, Val Loss: 7.0081
+Epoch [20/500], Train Loss: 4.2748, Val Loss: 4.3014
+Epoch [30/500], Train Loss: 3.0881, Val Loss: 3.1738
+Epoch [40/500], Train Loss: 2.5370, Val Loss: 2.6313
+Epoch [50/500], Train Loss: 2.2126, Val Loss: 2.3133
+Epoch [60/500], Train Loss: 2.0009, Val Loss: 2.1051
+Epoch [70/500], Train Loss: 1.8566, Val Loss: 1.9604
+Epoch [80/500], Train Loss: 1.7517, Val Loss: 1.8617
+Epoch [90/500], Train Loss: 1.6747, Val Loss: 1.7741
+Epoch [100/500], Train Loss: 1.6110, Val Loss: 1.7175
+Epoch [110/500], Train Loss: 1.5680, Val Loss: 1.6721
+Epoch [120/500], Train Loss: 1.5316, Val Loss: 1.6383
+Epoch [130/500], Train Loss: 1.5023, Val Loss: 1.6133
+Epoch [140/500], Train Loss: 1.4703, Val Loss: 1.5875
+Epoch [150/500], Train Loss: 1.4513, Val Loss: 1.5670
+Epoch [160/500], Train Loss: 1.4320, Val Loss: 1.5518
+Epoch [170/500], Train Loss: 1.4133, Val Loss: 1.5391
+Epoch [180/500], Train Loss: 1.4000, Val Loss: 1.5248
+Epoch [190/500], Train Loss: 1.3898, Val Loss: 1.5227
+Epoch [200/500], Train Loss: 1.3798, Val Loss: 1.5115
+Epoch [210/500], Train Loss: 1.3738, Val Loss: 1.5038
+Epoch [220/500], Train Loss: 1.3645, Val Loss: 1.4991
+Epoch [230/500], Train Loss: 1.3578, Val Loss: 1.4924
+Epoch [240/500], Train Loss: 1.3539, Val Loss: 1.4931
+Epoch [250/500], Train Loss: 1.3468, Val Loss: 1.4861
+Epoch [260/500], Train Loss: 1.3448, Val Loss: 1.4810
+Epoch [270/500], Train Loss: 1.3410, Val Loss: 1.4798
+Epoch [280/500], Train Loss: 1.3378, Val Loss: 1.4758
+Epoch [290/500], Train Loss: 1.3319, Val Loss: 1.4694
+Epoch [300/500], Train Loss: 1.3275, Val Loss: 1.4661
+Epoch [310/500], Train Loss: 1.3246, Val Loss: 1.4649
+Epoch [320/500], Train Loss: 1.3250, Val Loss: 1.4630
+Epoch [330/500], Train Loss: 1.3231, Val Loss: 1.4617
+Epoch [340/500], Train Loss: 1.3198, Val Loss: 1.4567
+Epoch [350/500], Train Loss: 1.3177, Val Loss: 1.4607
+Epoch [360/500], Train Loss: 1.3164, Val Loss: 1.4582
+Epoch [370/500], Train Loss: 1.3110, Val Loss: 1.4497
+Epoch [380/500], Train Loss: 1.3160, Val Loss: 1.4576
+Epoch [390/500], Train Loss: 1.3078, Val Loss: 1.4468
+Epoch [400/500], Train Loss: 1.3081, Val Loss: 1.4480
+Epoch [410/500], Train Loss: 1.3041, Val Loss: 1.4432
+Epoch [420/500], Train Loss: 1.3061, Val Loss: 1.4426
+Epoch [430/500], Train Loss: 1.3075, Val Loss: 1.4395
+Epoch [440/500], Train Loss: 1.3044, Val Loss: 1.4405
+Epoch [450/500], Train Loss: 1.3047, Val Loss: 1.4401
+Epoch [460/500], Train Loss: 1.3022, Val Loss: 1.4397
+Epoch [470/500], Train Loss: 1.3032, Val Loss: 1.4385
+Epoch [480/500], Train Loss: 1.3019, Val Loss: 1.4394
+Epoch [490/500], Train Loss: 1.2972, Val Loss: 1.4346
+Epoch [500/500], Train Loss: 1.2961, Val Loss: 1.4323
+Training finished.
+--- Evaluating model for A_sym_norm on Test Set ---
+**************************************************
+*** Final Test SNR for A_sym_norm: 23.45 dB ***
+**************************************************
+
+--- Training for Graph Shift Operator: L_norm ---
+Model Initialized. Learnable parameters (per layer):
+  alpha (initial): 0.5
+  beta (initial): 0.5
+  H shape: torch.Size([200, 6])
+Epoch [10/500], Train Loss: 7.0424, Val Loss: 7.0013
+Epoch [20/500], Train Loss: 4.2858, Val Loss: 4.3157
+Epoch [30/500], Train Loss: 3.1174, Val Loss: 3.1810
+Epoch [40/500], Train Loss: 2.5478, Val Loss: 2.6233
+Epoch [50/500], Train Loss: 2.2156, Val Loss: 2.3008
+Epoch [60/500], Train Loss: 2.0094, Val Loss: 2.0910
+Epoch [70/500], Train Loss: 1.8650, Val Loss: 1.9474
+Epoch [80/500], Train Loss: 1.7586, Val Loss: 1.8494
+Epoch [90/500], Train Loss: 1.6814, Val Loss: 1.7667
+Epoch [100/500], Train Loss: 1.6213, Val Loss: 1.7094
+Epoch [110/500], Train Loss: 1.5769, Val Loss: 1.6637
+Epoch [120/500], Train Loss: 1.5270, Val Loss: 1.6225
+Epoch [130/500], Train Loss: 1.4960, Val Loss: 1.5924
+Epoch [140/500], Train Loss: 1.4652, Val Loss: 1.5636
+Epoch [150/500], Train Loss: 1.4402, Val Loss: 1.5436
+Epoch [160/500], Train Loss: 1.4180, Val Loss: 1.5166
+Epoch [170/500], Train Loss: 1.3981, Val Loss: 1.4991
+Epoch [180/500], Train Loss: 1.3817, Val Loss: 1.4821
+Epoch [190/500], Train Loss: 1.3670, Val Loss: 1.4682
+Epoch [200/500], Train Loss: 1.3507, Val Loss: 1.4553
+Epoch [210/500], Train Loss: 1.3413, Val Loss: 1.4455
+Epoch [220/500], Train Loss: 1.3250, Val Loss: 1.4281
+Epoch [230/500], Train Loss: 1.3191, Val Loss: 1.4167
+Epoch [240/500], Train Loss: 1.3075, Val Loss: 1.4087
+Epoch [250/500], Train Loss: 1.2982, Val Loss: 1.3985
+Epoch [260/500], Train Loss: 1.2934, Val Loss: 1.3929
+Epoch [270/500], Train Loss: 1.2852, Val Loss: 1.3871
+Epoch [280/500], Train Loss: 1.2766, Val Loss: 1.3778
+Epoch [290/500], Train Loss: 1.2694, Val Loss: 1.3699
+Epoch [300/500], Train Loss: 1.2677, Val Loss: 1.3696
+Epoch [310/500], Train Loss: 1.2599, Val Loss: 1.3716
+Epoch [320/500], Train Loss: 1.2587, Val Loss: 1.3565
+Epoch [330/500], Train Loss: 1.2477, Val Loss: 1.3598
+Epoch [340/500], Train Loss: 1.2485, Val Loss: 1.3492
+Epoch [350/500], Train Loss: 1.2448, Val Loss: 1.3469
+Epoch [360/500], Train Loss: 1.2386, Val Loss: 1.3444
+Epoch [370/500], Train Loss: 1.2374, Val Loss: 1.3408
+Epoch [380/500], Train Loss: 1.2349, Val Loss: 1.3328
+Epoch [390/500], Train Loss: 1.2316, Val Loss: 1.3320
+Epoch [400/500], Train Loss: 1.2242, Val Loss: 1.3250
+Epoch [410/500], Train Loss: 1.2242, Val Loss: 1.3223
+Epoch [420/500], Train Loss: 1.2222, Val Loss: 1.3212
+Epoch [430/500], Train Loss: 1.2158, Val Loss: 1.3229
+Epoch [440/500], Train Loss: 1.2149, Val Loss: 1.3221
+Epoch [450/500], Train Loss: 1.2153, Val Loss: 1.3212
+Epoch [460/500], Train Loss: 1.2129, Val Loss: 1.3146
+Epoch [470/500], Train Loss: 1.2094, Val Loss: 1.3146
+Epoch [480/500], Train Loss: 1.2119, Val Loss: 1.3134
+Epoch [490/500], Train Loss: 1.2065, Val Loss: 1.3092
+Epoch [500/500], Train Loss: 1.2045, Val Loss: 1.3068
+Training finished.
+--- Evaluating model for L_norm on Test Set ---
+**************************************************
+*** Final Test SNR for L_norm: 23.81 dB ***
+**************************************************
+--------------------------------------------------
+Adding noise for target SNR: 6.4 dB
+Creating data samples...
+Data ready: 340 train, 69 val, 70 test samples.
+
+--- Training for Graph Shift Operator: A ---
+Model Initialized. Learnable parameters (per layer):
+  alpha (initial): 0.5
+  beta (initial): 0.5
+  H shape: torch.Size([200, 6])
+Epoch [10/500], Train Loss: 23.3218, Val Loss: 23.2320
+Epoch [20/500], Train Loss: 12.8990, Val Loss: 13.2503
+Epoch [30/500], Train Loss: 8.6813, Val Loss: 9.1601
+Epoch [40/500], Train Loss: 6.7186, Val Loss: 7.2343
+Epoch [50/500], Train Loss: 5.6648, Val Loss: 6.1876
+Epoch [60/500], Train Loss: 5.0234, Val Loss: 5.5572
+Epoch [70/500], Train Loss: 4.5886, Val Loss: 5.1130
+Epoch [80/500], Train Loss: 4.3135, Val Loss: 4.7914
+Epoch [90/500], Train Loss: 4.0842, Val Loss: 4.5372
+Epoch [100/500], Train Loss: 3.8945, Val Loss: 4.3863
+Epoch [110/500], Train Loss: 3.7621, Val Loss: 4.2194
+Epoch [120/500], Train Loss: 3.6497, Val Loss: 4.1045
+Epoch [130/500], Train Loss: 3.5577, Val Loss: 3.9913
+Epoch [140/500], Train Loss: 3.4681, Val Loss: 3.9172
+Epoch [150/500], Train Loss: 3.3944, Val Loss: 3.8458
+Epoch [160/500], Train Loss: 3.3270, Val Loss: 3.7934
+Epoch [170/500], Train Loss: 3.2770, Val Loss: 3.7288
+Epoch [180/500], Train Loss: 3.2237, Val Loss: 3.7005
+Epoch [190/500], Train Loss: 3.1703, Val Loss: 3.6145
+Epoch [200/500], Train Loss: 3.1308, Val Loss: 3.6021
+Epoch [210/500], Train Loss: 3.0968, Val Loss: 3.5803
+Epoch [220/500], Train Loss: 3.0555, Val Loss: 3.5378
+Epoch [230/500], Train Loss: 3.0242, Val Loss: 3.5169
+Epoch [240/500], Train Loss: 3.0039, Val Loss: 3.4721
+Epoch [250/500], Train Loss: 2.9732, Val Loss: 3.4434
+Epoch [260/500], Train Loss: 2.9534, Val Loss: 3.4103
+Epoch [270/500], Train Loss: 2.9237, Val Loss: 3.4353
+Epoch [280/500], Train Loss: 2.9018, Val Loss: 3.3851
+Epoch [290/500], Train Loss: 2.8802, Val Loss: 3.3687
+Epoch [300/500], Train Loss: 2.8573, Val Loss: 3.3412
+Epoch [310/500], Train Loss: 2.8481, Val Loss: 3.3242
+Epoch [320/500], Train Loss: 2.8213, Val Loss: 3.3169
+Epoch [330/500], Train Loss: 2.8084, Val Loss: 3.2991
+Epoch [340/500], Train Loss: 2.7910, Val Loss: 3.2687
+Epoch [350/500], Train Loss: 2.7577, Val Loss: 3.2826
+Epoch [360/500], Train Loss: 2.7664, Val Loss: 3.2775
+Epoch [370/500], Train Loss: 2.7518, Val Loss: 3.2528
+Epoch [380/500], Train Loss: 2.7362, Val Loss: 3.2477
+Epoch [390/500], Train Loss: 2.7163, Val Loss: 3.2108
+Epoch [400/500], Train Loss: 2.7086, Val Loss: 3.2039
+Epoch [410/500], Train Loss: 2.7052, Val Loss: 3.1949
+Epoch [420/500], Train Loss: 2.6862, Val Loss: 3.1754
+Epoch [430/500], Train Loss: 2.6716, Val Loss: 3.1848
+Epoch [440/500], Train Loss: 2.6616, Val Loss: 3.1818
+Epoch [450/500], Train Loss: 2.6665, Val Loss: 3.1509
+Epoch [460/500], Train Loss: 2.6603, Val Loss: 3.1417
+Epoch [470/500], Train Loss: 2.6365, Val Loss: 3.1308
+Epoch [480/500], Train Loss: 2.6257, Val Loss: 3.1311
+Epoch [490/500], Train Loss: 2.6143, Val Loss: 3.1386
+Epoch [500/500], Train Loss: 2.6125, Val Loss: 3.1082
+Training finished.
+--- Evaluating model for A on Test Set ---
+**************************************************
+*** Final Test SNR for A: 20.05 dB ***
+**************************************************
+
+--- Training for Graph Shift Operator: D ---
+Model Initialized. Learnable parameters (per layer):
+  alpha (initial): 0.5
+  beta (initial): 0.5
+  H shape: torch.Size([200, 6])
+Epoch [10/500], Train Loss: 25.6620, Val Loss: 25.7324
+Epoch [20/500], Train Loss: 16.7965, Val Loss: 17.3693
+Epoch [30/500], Train Loss: 13.4498, Val Loss: 14.2175
+Epoch [40/500], Train Loss: 11.9657, Val Loss: 12.7978
+Epoch [50/500], Train Loss: 11.2054, Val Loss: 12.0319
+Epoch [60/500], Train Loss: 10.7353, Val Loss: 11.6027
+Epoch [70/500], Train Loss: 10.4277, Val Loss: 11.3134
+Epoch [80/500], Train Loss: 10.2225, Val Loss: 11.1306
+Epoch [90/500], Train Loss: 10.0789, Val Loss: 10.9876
+Epoch [100/500], Train Loss: 9.9626, Val Loss: 10.8798
+Epoch [110/500], Train Loss: 9.8816, Val Loss: 10.7995
+Epoch [120/500], Train Loss: 9.7912, Val Loss: 10.7222
+Epoch [130/500], Train Loss: 9.7096, Val Loss: 10.6595
+Epoch [140/500], Train Loss: 9.6653, Val Loss: 10.6225
+Epoch [150/500], Train Loss: 9.6216, Val Loss: 10.6056
+Epoch [160/500], Train Loss: 9.5799, Val Loss: 10.5426
+Epoch [170/500], Train Loss: 9.5262, Val Loss: 10.5211
+Epoch [180/500], Train Loss: 9.4912, Val Loss: 10.5100
+Epoch [190/500], Train Loss: 9.4768, Val Loss: 10.4676
+Epoch [200/500], Train Loss: 9.4632, Val Loss: 10.4307
+Epoch [210/500], Train Loss: 9.4717, Val Loss: 10.4213
+Epoch [220/500], Train Loss: 9.4441, Val Loss: 10.4061
+Epoch [230/500], Train Loss: 9.3851, Val Loss: 10.3798
+Epoch [240/500], Train Loss: 9.4016, Val Loss: 10.3810
+Epoch [250/500], Train Loss: 9.3711, Val Loss: 10.3603
+Epoch [260/500], Train Loss: 9.3736, Val Loss: 10.3304
+Epoch [270/500], Train Loss: 9.3456, Val Loss: 10.3126
+Epoch [280/500], Train Loss: 9.3417, Val Loss: 10.3267
+Epoch [290/500], Train Loss: 9.2890, Val Loss: 10.3029
+Epoch [300/500], Train Loss: 9.3040, Val Loss: 10.2974
+Epoch [310/500], Train Loss: 9.3083, Val Loss: 10.2859
+Epoch [320/500], Train Loss: 9.2887, Val Loss: 10.2966
+Epoch [330/500], Train Loss: 9.2792, Val Loss: 10.2664
+Epoch [340/500], Train Loss: 9.2322, Val Loss: 10.2801
+Epoch [350/500], Train Loss: 9.2416, Val Loss: 10.2465
+Epoch [360/500], Train Loss: 9.2580, Val Loss: 10.2529
+Epoch [370/500], Train Loss: 9.2788, Val Loss: 10.2367
+Epoch [380/500], Train Loss: 9.2490, Val Loss: 10.2590
+Epoch [390/500], Train Loss: 9.2459, Val Loss: 10.2590
+Epoch [400/500], Train Loss: 9.2481, Val Loss: 10.2426
+Epoch [410/500], Train Loss: 9.2210, Val Loss: 10.2277
+Epoch [420/500], Train Loss: 9.2580, Val Loss: 10.2237
+Epoch [430/500], Train Loss: 9.2201, Val Loss: 10.2179
+Epoch [440/500], Train Loss: 9.2337, Val Loss: 10.2195
+Epoch [450/500], Train Loss: 9.2351, Val Loss: 10.2415
+Epoch [460/500], Train Loss: 9.2246, Val Loss: 10.2635
+Epoch [470/500], Train Loss: 9.1971, Val Loss: 10.2057
+Epoch [480/500], Train Loss: 9.2041, Val Loss: 10.2215
+Epoch [490/500], Train Loss: 9.2233, Val Loss: 10.2567
+Epoch [500/500], Train Loss: 9.2170, Val Loss: 10.2214
+Training finished.
+--- Evaluating model for D on Test Set ---
+**************************************************
+*** Final Test SNR for D: 14.90 dB ***
+**************************************************
+
+--- Training for Graph Shift Operator: L ---
+Model Initialized. Learnable parameters (per layer):
+  alpha (initial): 0.5
+  beta (initial): 0.5
+  H shape: torch.Size([200, 6])
+Epoch [10/500], Train Loss: 21.7832, Val Loss: 21.5850
+Epoch [20/500], Train Loss: 12.4731, Val Loss: 12.6365
+Epoch [30/500], Train Loss: 8.2047, Val Loss: 8.4950
+Epoch [40/500], Train Loss: 6.1223, Val Loss: 6.4225
+Epoch [50/500], Train Loss: 4.9970, Val Loss: 5.3629
+Epoch [60/500], Train Loss: 4.3297, Val Loss: 4.7203
+Epoch [70/500], Train Loss: 3.8952, Val Loss: 4.2666
+Epoch [80/500], Train Loss: 3.5817, Val Loss: 3.9732
+Epoch [90/500], Train Loss: 3.3500, Val Loss: 3.7303
+Epoch [100/500], Train Loss: 3.1432, Val Loss: 3.5309
+Epoch [110/500], Train Loss: 2.9797, Val Loss: 3.3653
+Epoch [120/500], Train Loss: 2.8528, Val Loss: 3.2364
+Epoch [130/500], Train Loss: 2.7443, Val Loss: 3.0943
+Epoch [140/500], Train Loss: 2.6392, Val Loss: 3.0025
+Epoch [150/500], Train Loss: 2.5658, Val Loss: 2.9168
+Epoch [160/500], Train Loss: 2.5056, Val Loss: 2.8511
+Epoch [170/500], Train Loss: 2.4476, Val Loss: 2.8192
+Epoch [180/500], Train Loss: 2.3955, Val Loss: 2.7671
+Epoch [190/500], Train Loss: 2.3433, Val Loss: 2.7344
+Epoch [200/500], Train Loss: 2.3103, Val Loss: 2.6568
+Epoch [210/500], Train Loss: 2.2754, Val Loss: 2.6188
+Epoch [220/500], Train Loss: 2.2531, Val Loss: 2.6468
+Epoch [230/500], Train Loss: 2.2195, Val Loss: 2.5951
+Epoch [240/500], Train Loss: 2.1990, Val Loss: 2.5728
+Epoch [250/500], Train Loss: 2.1825, Val Loss: 2.5711
+Epoch [260/500], Train Loss: 2.1476, Val Loss: 2.5112
+Epoch [270/500], Train Loss: 2.1330, Val Loss: 2.4862
+Epoch [280/500], Train Loss: 2.1183, Val Loss: 2.5090
+Epoch [290/500], Train Loss: 2.0997, Val Loss: 2.4652
+Epoch [300/500], Train Loss: 2.0843, Val Loss: 2.4630
+Epoch [310/500], Train Loss: 2.0750, Val Loss: 2.4418
+Epoch [320/500], Train Loss: 2.0566, Val Loss: 2.4374
+Epoch [330/500], Train Loss: 2.0481, Val Loss: 2.4588
+Epoch [340/500], Train Loss: 2.0385, Val Loss: 2.4429
+Epoch [350/500], Train Loss: 2.0223, Val Loss: 2.4012
+Epoch [360/500], Train Loss: 2.0128, Val Loss: 2.4296
+Epoch [370/500], Train Loss: 2.0080, Val Loss: 2.3818
+Epoch [380/500], Train Loss: 1.9949, Val Loss: 2.3982
+Epoch [390/500], Train Loss: 1.9841, Val Loss: 2.3756
+Epoch [400/500], Train Loss: 1.9775, Val Loss: 2.3809
+Epoch [410/500], Train Loss: 1.9643, Val Loss: 2.3735
+Epoch [420/500], Train Loss: 1.9653, Val Loss: 2.3922
+Epoch [430/500], Train Loss: 1.9567, Val Loss: 2.3629
+Epoch [440/500], Train Loss: 1.9482, Val Loss: 2.3460
+Epoch [450/500], Train Loss: 1.9407, Val Loss: 2.3539
+Epoch [460/500], Train Loss: 1.9281, Val Loss: 2.3523
+Epoch [470/500], Train Loss: 1.9261, Val Loss: 2.3459
+Epoch [480/500], Train Loss: 1.9095, Val Loss: 2.3378
+Epoch [490/500], Train Loss: 1.9030, Val Loss: 2.3357
+Epoch [500/500], Train Loss: 1.8973, Val Loss: 2.3249
+Training finished.
+--- Evaluating model for L on Test Set ---
+**************************************************
+*** Final Test SNR for L: 21.21 dB ***
+**************************************************
+
+--- Training for Graph Shift Operator: Q_row_norm ---
+Model Initialized. Learnable parameters (per layer):
+  alpha (initial): 0.5
+  beta (initial): 0.5
+  H shape: torch.Size([200, 6])
+Epoch [10/500], Train Loss: 22.9388, Val Loss: 22.7952
+Epoch [20/500], Train Loss: 12.7522, Val Loss: 12.9248
+Epoch [30/500], Train Loss: 8.0895, Val Loss: 8.4173
+Epoch [40/500], Train Loss: 5.9739, Val Loss: 6.3008
+Epoch [50/500], Train Loss: 4.8158, Val Loss: 5.1092
+Epoch [60/500], Train Loss: 4.0919, Val Loss: 4.3953
+Epoch [70/500], Train Loss: 3.6024, Val Loss: 3.9089
+Epoch [80/500], Train Loss: 3.2511, Val Loss: 3.5171
+Epoch [90/500], Train Loss: 2.9679, Val Loss: 3.2862
+Epoch [100/500], Train Loss: 2.7726, Val Loss: 3.0896
+Epoch [110/500], Train Loss: 2.6288, Val Loss: 2.9583
+Epoch [120/500], Train Loss: 2.4935, Val Loss: 2.8103
+Epoch [130/500], Train Loss: 2.3868, Val Loss: 2.7126
+Epoch [140/500], Train Loss: 2.2997, Val Loss: 2.6535
+Epoch [150/500], Train Loss: 2.2177, Val Loss: 2.5555
+Epoch [160/500], Train Loss: 2.1483, Val Loss: 2.4687
+Epoch [170/500], Train Loss: 2.0843, Val Loss: 2.4023
+Epoch [180/500], Train Loss: 2.0321, Val Loss: 2.3588
+Epoch [190/500], Train Loss: 1.9799, Val Loss: 2.3180
+Epoch [200/500], Train Loss: 1.9323, Val Loss: 2.2874
+Epoch [210/500], Train Loss: 1.8995, Val Loss: 2.2589
+Epoch [220/500], Train Loss: 1.8554, Val Loss: 2.2076
+Epoch [230/500], Train Loss: 1.8247, Val Loss: 2.1421
+Epoch [240/500], Train Loss: 1.7849, Val Loss: 2.1408
+Epoch [250/500], Train Loss: 1.7593, Val Loss: 2.0968
+Epoch [260/500], Train Loss: 1.7244, Val Loss: 2.0575
+Epoch [270/500], Train Loss: 1.7096, Val Loss: 2.0289
+Epoch [280/500], Train Loss: 1.6802, Val Loss: 2.0195
+Epoch [290/500], Train Loss: 1.6683, Val Loss: 1.9843
+Epoch [300/500], Train Loss: 1.6460, Val Loss: 2.0010
+Epoch [310/500], Train Loss: 1.6297, Val Loss: 1.9647
+Epoch [320/500], Train Loss: 1.6139, Val Loss: 1.9409
+Epoch [330/500], Train Loss: 1.5951, Val Loss: 1.9424
+Epoch [340/500], Train Loss: 1.5914, Val Loss: 1.9407
+Epoch [350/500], Train Loss: 1.5809, Val Loss: 1.8982
+Epoch [360/500], Train Loss: 1.5597, Val Loss: 1.8923
+Epoch [370/500], Train Loss: 1.5552, Val Loss: 1.8984
+Epoch [380/500], Train Loss: 1.5456, Val Loss: 1.8852
+Epoch [390/500], Train Loss: 1.5384, Val Loss: 1.8862
+Epoch [400/500], Train Loss: 1.5321, Val Loss: 1.8706
+Epoch [410/500], Train Loss: 1.5337, Val Loss: 1.8674
+Epoch [420/500], Train Loss: 1.5142, Val Loss: 1.8576
+Epoch [430/500], Train Loss: 1.5051, Val Loss: 1.8346
+Epoch [440/500], Train Loss: 1.5085, Val Loss: 1.8169
+Epoch [450/500], Train Loss: 1.5009, Val Loss: 1.8433
+Epoch [460/500], Train Loss: 1.4903, Val Loss: 1.8395
+Epoch [470/500], Train Loss: 1.4872, Val Loss: 1.8179
+Epoch [480/500], Train Loss: 1.4782, Val Loss: 1.8615
+Epoch [490/500], Train Loss: 1.4924, Val Loss: 1.8236
+Epoch [500/500], Train Loss: 1.4656, Val Loss: 1.8511
+Training finished.
+--- Evaluating model for Q_row_norm on Test Set ---
+**************************************************
+*** Final Test SNR for Q_row_norm: 22.43 dB ***
+**************************************************
+
+--- Training for Graph Shift Operator: A_sym_norm ---
+Model Initialized. Learnable parameters (per layer):
+  alpha (initial): 0.5
+  beta (initial): 0.5
+  H shape: torch.Size([200, 6])
+Epoch [10/500], Train Loss: 23.0206, Val Loss: 22.7208
+Epoch [20/500], Train Loss: 12.8845, Val Loss: 13.0500
+Epoch [30/500], Train Loss: 8.3654, Val Loss: 8.6814
+Epoch [40/500], Train Loss: 6.3124, Val Loss: 6.6648
+Epoch [50/500], Train Loss: 5.1543, Val Loss: 5.5556
+Epoch [60/500], Train Loss: 4.4229, Val Loss: 4.8154
+Epoch [70/500], Train Loss: 3.9277, Val Loss: 4.3060
+Epoch [80/500], Train Loss: 3.5447, Val Loss: 3.9251
+Epoch [90/500], Train Loss: 3.2668, Val Loss: 3.6568
+Epoch [100/500], Train Loss: 3.0323, Val Loss: 3.4133
+Epoch [110/500], Train Loss: 2.8610, Val Loss: 3.1980
+Epoch [120/500], Train Loss: 2.7031, Val Loss: 3.0761
+Epoch [130/500], Train Loss: 2.5852, Val Loss: 2.9514
+Epoch [140/500], Train Loss: 2.4875, Val Loss: 2.8556
+Epoch [150/500], Train Loss: 2.4129, Val Loss: 2.7590
+Epoch [160/500], Train Loss: 2.3411, Val Loss: 2.7064
+Epoch [170/500], Train Loss: 2.2963, Val Loss: 2.6144
+Epoch [180/500], Train Loss: 2.2387, Val Loss: 2.5953
+Epoch [190/500], Train Loss: 2.2000, Val Loss: 2.5492
+Epoch [200/500], Train Loss: 2.1712, Val Loss: 2.5389
+Epoch [210/500], Train Loss: 2.1319, Val Loss: 2.4652
+Epoch [220/500], Train Loss: 2.0989, Val Loss: 2.4484
+Epoch [230/500], Train Loss: 2.0697, Val Loss: 2.4021
+Epoch [240/500], Train Loss: 2.0495, Val Loss: 2.3860
+Epoch [250/500], Train Loss: 2.0313, Val Loss: 2.3636
+Epoch [260/500], Train Loss: 2.0097, Val Loss: 2.3438
+Epoch [270/500], Train Loss: 1.9883, Val Loss: 2.3099
+Epoch [280/500], Train Loss: 1.9650, Val Loss: 2.2997
+Epoch [290/500], Train Loss: 1.9477, Val Loss: 2.2937
+Epoch [300/500], Train Loss: 1.9377, Val Loss: 2.2985
+Epoch [310/500], Train Loss: 1.9135, Val Loss: 2.2628
+Epoch [320/500], Train Loss: 1.9040, Val Loss: 2.2585
+Epoch [330/500], Train Loss: 1.9046, Val Loss: 2.2467
+Epoch [340/500], Train Loss: 1.8700, Val Loss: 2.2386
+Epoch [350/500], Train Loss: 1.8686, Val Loss: 2.2389
+Epoch [360/500], Train Loss: 1.8622, Val Loss: 2.2234
+Epoch [370/500], Train Loss: 1.8491, Val Loss: 2.2044
+Epoch [380/500], Train Loss: 1.8354, Val Loss: 2.2052
+Epoch [390/500], Train Loss: 1.8292, Val Loss: 2.2081
+Epoch [400/500], Train Loss: 1.8371, Val Loss: 2.2277
+Epoch [410/500], Train Loss: 1.8152, Val Loss: 2.1850
+Epoch [420/500], Train Loss: 1.8113, Val Loss: 2.1857
+Epoch [430/500], Train Loss: 1.8159, Val Loss: 2.2086
+Epoch [440/500], Train Loss: 1.8020, Val Loss: 2.1681
+Epoch [450/500], Train Loss: 1.7936, Val Loss: 2.2038
+Epoch [460/500], Train Loss: 1.7938, Val Loss: 2.1748
+Epoch [470/500], Train Loss: 1.7777, Val Loss: 2.1626
+Epoch [480/500], Train Loss: 1.7796, Val Loss: 2.1824
+Epoch [490/500], Train Loss: 1.7759, Val Loss: 2.1370
+Epoch [500/500], Train Loss: 1.7692, Val Loss: 2.1327
+Training finished.
+--- Evaluating model for A_sym_norm on Test Set ---
+**************************************************
+*** Final Test SNR for A_sym_norm: 21.78 dB ***
+**************************************************
+
+--- Training for Graph Shift Operator: L_norm ---
+Model Initialized. Learnable parameters (per layer):
+  alpha (initial): 0.5
+  beta (initial): 0.5
+  H shape: torch.Size([200, 6])
+Epoch [10/500], Train Loss: 22.7839, Val Loss: 22.5954
+Epoch [20/500], Train Loss: 12.5280, Val Loss: 12.8316
+Epoch [30/500], Train Loss: 8.1853, Val Loss: 8.5737
+Epoch [40/500], Train Loss: 6.1445, Val Loss: 6.5391
+Epoch [50/500], Train Loss: 5.0120, Val Loss: 5.3892
+Epoch [60/500], Train Loss: 4.2900, Val Loss: 4.6578
+Epoch [70/500], Train Loss: 3.7876, Val Loss: 4.1808
+Epoch [80/500], Train Loss: 3.4442, Val Loss: 3.8135
+Epoch [90/500], Train Loss: 3.1649, Val Loss: 3.5582
+Epoch [100/500], Train Loss: 2.9663, Val Loss: 3.3353
+Epoch [110/500], Train Loss: 2.7958, Val Loss: 3.2127
+Epoch [120/500], Train Loss: 2.6469, Val Loss: 3.0195
+Epoch [130/500], Train Loss: 2.5292, Val Loss: 2.9124
+Epoch [140/500], Train Loss: 2.4162, Val Loss: 2.7935
+Epoch [150/500], Train Loss: 2.3154, Val Loss: 2.6905
+Epoch [160/500], Train Loss: 2.2366, Val Loss: 2.5935
+Epoch [170/500], Train Loss: 2.1517, Val Loss: 2.5224
+Epoch [180/500], Train Loss: 2.1003, Val Loss: 2.4339
+Epoch [190/500], Train Loss: 2.0254, Val Loss: 2.4111
+Epoch [200/500], Train Loss: 1.9704, Val Loss: 2.3435
+Epoch [210/500], Train Loss: 1.9212, Val Loss: 2.3092
+Epoch [220/500], Train Loss: 1.8898, Val Loss: 2.2399
+Epoch [230/500], Train Loss: 1.8470, Val Loss: 2.2056
+Epoch [240/500], Train Loss: 1.8111, Val Loss: 2.1971
+Epoch [250/500], Train Loss: 1.7813, Val Loss: 2.1175
+Epoch [260/500], Train Loss: 1.7593, Val Loss: 2.1156
+Epoch [270/500], Train Loss: 1.7344, Val Loss: 2.0833
+Epoch [280/500], Train Loss: 1.7148, Val Loss: 2.0662
+Epoch [290/500], Train Loss: 1.6935, Val Loss: 2.0521
+Epoch [300/500], Train Loss: 1.6802, Val Loss: 2.0576
+Epoch [310/500], Train Loss: 1.6682, Val Loss: 2.0673
+Epoch [320/500], Train Loss: 1.6538, Val Loss: 1.9913
+Epoch [330/500], Train Loss: 1.6370, Val Loss: 1.9623
+Epoch [340/500], Train Loss: 1.6160, Val Loss: 1.9781
+Epoch [350/500], Train Loss: 1.6111, Val Loss: 1.9364
+Epoch [360/500], Train Loss: 1.5977, Val Loss: 1.9447
+Epoch [370/500], Train Loss: 1.5929, Val Loss: 1.9271
+Epoch [380/500], Train Loss: 1.5849, Val Loss: 1.9175
+Epoch [390/500], Train Loss: 1.5786, Val Loss: 1.9198
+Epoch [400/500], Train Loss: 1.5811, Val Loss: 1.8842
+Epoch [410/500], Train Loss: 1.5644, Val Loss: 1.8779
+Epoch [420/500], Train Loss: 1.5614, Val Loss: 1.8788
+Epoch [430/500], Train Loss: 1.5497, Val Loss: 1.8588
+Epoch [440/500], Train Loss: 1.5503, Val Loss: 1.8444
+Epoch [450/500], Train Loss: 1.5471, Val Loss: 1.9353
+Epoch [460/500], Train Loss: 1.5323, Val Loss: 1.8345
+Epoch [470/500], Train Loss: 1.5307, Val Loss: 1.8400
+Epoch [480/500], Train Loss: 1.5240, Val Loss: 1.8553
+Epoch [490/500], Train Loss: 1.5240, Val Loss: 1.8312
+Epoch [500/500], Train Loss: 1.5116, Val Loss: 1.8481
+Training finished.
+--- Evaluating model for L_norm on Test Set ---
+**************************************************
+*** Final Test SNR for L_norm: 22.30 dB ***
+**************************************************
+--------------------------------------------------
+Adding noise for target SNR: 2.87 dB
+Creating data samples...
+Data ready: 340 train, 69 val, 70 test samples.
+
+--- Training for Graph Shift Operator: A ---
+Model Initialized. Learnable parameters (per layer):
+  alpha (initial): 0.5
+  beta (initial): 0.5
+  H shape: torch.Size([200, 6])
+Epoch [10/500], Train Loss: 46.9157, Val Loss: 45.5362
+Epoch [20/500], Train Loss: 24.4348, Val Loss: 24.2784
+Epoch [30/500], Train Loss: 15.5028, Val Loss: 15.8296
+Epoch [40/500], Train Loss: 11.4184, Val Loss: 11.9332
+Epoch [50/500], Train Loss: 9.1939, Val Loss: 9.8190
+Epoch [60/500], Train Loss: 7.8805, Val Loss: 8.5649
+Epoch [70/500], Train Loss: 7.0947, Val Loss: 7.7811
+Epoch [80/500], Train Loss: 6.5350, Val Loss: 7.2405
+Epoch [90/500], Train Loss: 6.1459, Val Loss: 6.8563
+Epoch [100/500], Train Loss: 5.8483, Val Loss: 6.5607
+Epoch [110/500], Train Loss: 5.6092, Val Loss: 6.3568
+Epoch [120/500], Train Loss: 5.3894, Val Loss: 6.1979
+Epoch [130/500], Train Loss: 5.2380, Val Loss: 6.0563
+Epoch [140/500], Train Loss: 5.1260, Val Loss: 5.9041
+Epoch [150/500], Train Loss: 5.0109, Val Loss: 5.7958
+Epoch [160/500], Train Loss: 4.8766, Val Loss: 5.6938
+Epoch [170/500], Train Loss: 4.7837, Val Loss: 5.6263
+Epoch [180/500], Train Loss: 4.7121, Val Loss: 5.5632
+Epoch [190/500], Train Loss: 4.6306, Val Loss: 5.4727
+Epoch [200/500], Train Loss: 4.5518, Val Loss: 5.4244
+Epoch [210/500], Train Loss: 4.4566, Val Loss: 5.3700
+Epoch [220/500], Train Loss: 4.4063, Val Loss: 5.3241
+Epoch [230/500], Train Loss: 4.3444, Val Loss: 5.2511
+Epoch [240/500], Train Loss: 4.2592, Val Loss: 5.2118
+Epoch [250/500], Train Loss: 4.2175, Val Loss: 5.1676
+Epoch [260/500], Train Loss: 4.1693, Val Loss: 5.1302
+Epoch [270/500], Train Loss: 4.1134, Val Loss: 5.0722
+Epoch [280/500], Train Loss: 4.0642, Val Loss: 5.0331
+Epoch [290/500], Train Loss: 4.0197, Val Loss: 4.9984
+Epoch [300/500], Train Loss: 3.9783, Val Loss: 4.9646
+Epoch [310/500], Train Loss: 3.9237, Val Loss: 4.9378
+Epoch [320/500], Train Loss: 3.8945, Val Loss: 4.8866
+Epoch [330/500], Train Loss: 3.8367, Val Loss: 4.8494
+Epoch [340/500], Train Loss: 3.8073, Val Loss: 4.8131
+Epoch [350/500], Train Loss: 3.7738, Val Loss: 4.8105
+Epoch [360/500], Train Loss: 3.7628, Val Loss: 4.7497
+Epoch [370/500], Train Loss: 3.7257, Val Loss: 4.7372
+Epoch [380/500], Train Loss: 3.6893, Val Loss: 4.6989
+Epoch [390/500], Train Loss: 3.6778, Val Loss: 4.6692
+Epoch [400/500], Train Loss: 3.6516, Val Loss: 4.6599
+Epoch [410/500], Train Loss: 3.6174, Val Loss: 4.6275
+Epoch [420/500], Train Loss: 3.6112, Val Loss: 4.6174
+Epoch [430/500], Train Loss: 3.5671, Val Loss: 4.5932
+Epoch [440/500], Train Loss: 3.5482, Val Loss: 4.5844
+Epoch [450/500], Train Loss: 3.5424, Val Loss: 4.6100
+Epoch [460/500], Train Loss: 3.5188, Val Loss: 4.5574
+Epoch [470/500], Train Loss: 3.5030, Val Loss: 4.5400
+Epoch [480/500], Train Loss: 3.4933, Val Loss: 4.5168
+Epoch [490/500], Train Loss: 3.4533, Val Loss: 4.5100
+Epoch [500/500], Train Loss: 3.4506, Val Loss: 4.4920
+Training finished.
+--- Evaluating model for A on Test Set ---
+**************************************************
+*** Final Test SNR for A: 18.47 dB ***
+**************************************************
+
+--- Training for Graph Shift Operator: D ---
+Model Initialized. Learnable parameters (per layer):
+  alpha (initial): 0.5
+  beta (initial): 0.5
+  H shape: torch.Size([200, 6])
+Epoch [10/500], Train Loss: 51.1777, Val Loss: 49.8198
+Epoch [20/500], Train Loss: 32.0609, Val Loss: 32.1952
+Epoch [30/500], Train Loss: 24.8245, Val Loss: 25.4372
+Epoch [40/500], Train Loss: 21.4361, Val Loss: 22.3032
+Epoch [50/500], Train Loss: 19.6700, Val Loss: 20.5884
+Epoch [60/500], Train Loss: 18.5396, Val Loss: 19.5719
+Epoch [70/500], Train Loss: 17.8181, Val Loss: 18.8576
+Epoch [80/500], Train Loss: 17.1611, Val Loss: 18.3181
+Epoch [90/500], Train Loss: 16.7763, Val Loss: 17.9248
+Epoch [100/500], Train Loss: 16.4388, Val Loss: 17.5787
+Epoch [110/500], Train Loss: 16.1569, Val Loss: 17.3416
+Epoch [120/500], Train Loss: 15.9537, Val Loss: 17.1528
+Epoch [130/500], Train Loss: 15.7051, Val Loss: 16.9889
+Epoch [140/500], Train Loss: 15.5434, Val Loss: 16.8758
+Epoch [150/500], Train Loss: 15.4592, Val Loss: 16.7448
+Epoch [160/500], Train Loss: 15.3292, Val Loss: 16.6505
+Epoch [170/500], Train Loss: 15.2009, Val Loss: 16.5903
+Epoch [180/500], Train Loss: 15.1302, Val Loss: 16.4813
+Epoch [190/500], Train Loss: 15.0631, Val Loss: 16.4490
+Epoch [200/500], Train Loss: 15.0072, Val Loss: 16.4027
+Epoch [210/500], Train Loss: 14.9255, Val Loss: 16.3696
+Epoch [220/500], Train Loss: 14.8767, Val Loss: 16.3453
+Epoch [230/500], Train Loss: 14.8195, Val Loss: 16.3094
+Epoch [240/500], Train Loss: 14.8204, Val Loss: 16.2763
+Epoch [250/500], Train Loss: 14.7991, Val Loss: 16.2818
+Epoch [260/500], Train Loss: 14.7601, Val Loss: 16.2899
+Epoch [270/500], Train Loss: 14.7138, Val Loss: 16.2439
+Epoch [280/500], Train Loss: 14.6989, Val Loss: 16.2031
+Epoch [290/500], Train Loss: 14.6928, Val Loss: 16.2094
+Epoch [300/500], Train Loss: 14.6430, Val Loss: 16.2021
+Epoch [310/500], Train Loss: 14.6040, Val Loss: 16.1788
+Epoch [320/500], Train Loss: 14.6360, Val Loss: 16.1566
+Epoch [330/500], Train Loss: 14.6045, Val Loss: 16.1834
+Epoch [340/500], Train Loss: 14.6105, Val Loss: 16.1486
+Epoch [350/500], Train Loss: 14.5534, Val Loss: 16.1390
+Epoch [360/500], Train Loss: 14.5380, Val Loss: 16.1044
+Epoch [370/500], Train Loss: 14.5251, Val Loss: 16.0982
+Epoch [380/500], Train Loss: 14.5277, Val Loss: 16.0774
+Epoch [390/500], Train Loss: 14.4643, Val Loss: 16.0489
+Epoch [400/500], Train Loss: 14.4762, Val Loss: 16.0813
+Epoch [410/500], Train Loss: 14.4828, Val Loss: 16.0798
+Epoch [420/500], Train Loss: 14.4805, Val Loss: 16.0411
+Epoch [430/500], Train Loss: 14.4626, Val Loss: 16.0607
+Epoch [440/500], Train Loss: 14.4488, Val Loss: 16.0081
+Epoch [450/500], Train Loss: 14.4510, Val Loss: 16.0296
+Epoch [460/500], Train Loss: 14.3802, Val Loss: 16.0341
+Epoch [470/500], Train Loss: 14.4413, Val Loss: 16.0220
+Epoch [480/500], Train Loss: 14.4156, Val Loss: 16.0287
+Epoch [490/500], Train Loss: 14.4218, Val Loss: 16.0116
+Epoch [500/500], Train Loss: 14.3463, Val Loss: 16.0042
+Training finished.
+--- Evaluating model for D on Test Set ---
+**************************************************
+*** Final Test SNR for D: 12.75 dB ***
+**************************************************
+
+--- Training for Graph Shift Operator: L ---
+Model Initialized. Learnable parameters (per layer):
+  alpha (initial): 0.5
+  beta (initial): 0.5
+  H shape: torch.Size([200, 6])
+Epoch [10/500], Train Loss: 43.7100, Val Loss: 42.1591
+Epoch [20/500], Train Loss: 23.3821, Val Loss: 23.0315
+Epoch [30/500], Train Loss: 15.1415, Val Loss: 15.1989
+Epoch [40/500], Train Loss: 10.7782, Val Loss: 11.0572
+Epoch [50/500], Train Loss: 8.4466, Val Loss: 8.8459
+Epoch [60/500], Train Loss: 7.0972, Val Loss: 7.4905
+Epoch [70/500], Train Loss: 6.2301, Val Loss: 6.6557
+Epoch [80/500], Train Loss: 5.6170, Val Loss: 6.0476
+Epoch [90/500], Train Loss: 5.2136, Val Loss: 5.6349
+Epoch [100/500], Train Loss: 4.8815, Val Loss: 5.3100
+Epoch [110/500], Train Loss: 4.6196, Val Loss: 5.0661
+Epoch [120/500], Train Loss: 4.3950, Val Loss: 4.8404
+Epoch [130/500], Train Loss: 4.2109, Val Loss: 4.6581
+Epoch [140/500], Train Loss: 4.0327, Val Loss: 4.5069
+Epoch [150/500], Train Loss: 3.8869, Val Loss: 4.3560
+Epoch [160/500], Train Loss: 3.7281, Val Loss: 4.2303
+Epoch [170/500], Train Loss: 3.6291, Val Loss: 4.1134
+Epoch [180/500], Train Loss: 3.5027, Val Loss: 4.0051
+Epoch [190/500], Train Loss: 3.4083, Val Loss: 3.9243
+Epoch [200/500], Train Loss: 3.3271, Val Loss: 3.8532
+Epoch [210/500], Train Loss: 3.2230, Val Loss: 3.7780
+Epoch [220/500], Train Loss: 3.1639, Val Loss: 3.7239
+Epoch [230/500], Train Loss: 3.0670, Val Loss: 3.6682
+Epoch [240/500], Train Loss: 3.0184, Val Loss: 3.6136
+Epoch [250/500], Train Loss: 2.9478, Val Loss: 3.5793
+Epoch [260/500], Train Loss: 2.8991, Val Loss: 3.5410
+Epoch [270/500], Train Loss: 2.8484, Val Loss: 3.5088
+Epoch [280/500], Train Loss: 2.8023, Val Loss: 3.4790
+Epoch [290/500], Train Loss: 2.7640, Val Loss: 3.4618
+Epoch [300/500], Train Loss: 2.7068, Val Loss: 3.4302
+Epoch [310/500], Train Loss: 2.6830, Val Loss: 3.4209
+Epoch [320/500], Train Loss: 2.6405, Val Loss: 3.4066
+Epoch [330/500], Train Loss: 2.6283, Val Loss: 3.3941
+Epoch [340/500], Train Loss: 2.6005, Val Loss: 3.3901
+Epoch [350/500], Train Loss: 2.5568, Val Loss: 3.3810
+Epoch [360/500], Train Loss: 2.5256, Val Loss: 3.3718
+Epoch [370/500], Train Loss: 2.5005, Val Loss: 3.3747
+Epoch [380/500], Train Loss: 2.4871, Val Loss: 3.3567
+Epoch [390/500], Train Loss: 2.4671, Val Loss: 3.3471
+Epoch [400/500], Train Loss: 2.4481, Val Loss: 3.3343
+Epoch [410/500], Train Loss: 2.4233, Val Loss: 3.3421
+Epoch [420/500], Train Loss: 2.4026, Val Loss: 3.3298
+Epoch [430/500], Train Loss: 2.3943, Val Loss: 3.3199
+Epoch [440/500], Train Loss: 2.3776, Val Loss: 3.3144
+Epoch [450/500], Train Loss: 2.3603, Val Loss: 3.3168
+Epoch [460/500], Train Loss: 2.3437, Val Loss: 3.3093
+Epoch [470/500], Train Loss: 2.3400, Val Loss: 3.3062
+Epoch [480/500], Train Loss: 2.3238, Val Loss: 3.3015
+Epoch [490/500], Train Loss: 2.3248, Val Loss: 3.2985
+Epoch [500/500], Train Loss: 2.3047, Val Loss: 3.2972
+Training finished.
+--- Evaluating model for L on Test Set ---
+**************************************************
+*** Final Test SNR for L: 19.95 dB ***
+**************************************************
+
+--- Training for Graph Shift Operator: Q_row_norm ---
+Model Initialized. Learnable parameters (per layer):
+  alpha (initial): 0.5
+  beta (initial): 0.5
+  H shape: torch.Size([200, 6])
+Epoch [10/500], Train Loss: 44.8392, Val Loss: 43.5430
+Epoch [20/500], Train Loss: 24.2813, Val Loss: 24.2333
+Epoch [30/500], Train Loss: 15.5249, Val Loss: 15.7769
+Epoch [40/500], Train Loss: 11.1630, Val Loss: 11.6208
+Epoch [50/500], Train Loss: 8.8274, Val Loss: 9.2697
+Epoch [60/500], Train Loss: 7.3464, Val Loss: 7.7911
+Epoch [70/500], Train Loss: 6.2857, Val Loss: 6.7174
+Epoch [80/500], Train Loss: 5.5464, Val Loss: 5.9402
+Epoch [90/500], Train Loss: 4.9703, Val Loss: 5.3583
+Epoch [100/500], Train Loss: 4.5700, Val Loss: 4.9234
+Epoch [110/500], Train Loss: 4.2066, Val Loss: 4.5627
+Epoch [120/500], Train Loss: 3.9481, Val Loss: 4.2989
+Epoch [130/500], Train Loss: 3.7282, Val Loss: 4.1014
+Epoch [140/500], Train Loss: 3.5524, Val Loss: 3.8664
+Epoch [150/500], Train Loss: 3.3742, Val Loss: 3.6937
+Epoch [160/500], Train Loss: 3.2436, Val Loss: 3.5478
+Epoch [170/500], Train Loss: 3.1457, Val Loss: 3.4297
+Epoch [180/500], Train Loss: 2.9998, Val Loss: 3.3205
+Epoch [190/500], Train Loss: 2.9096, Val Loss: 3.2049
+Epoch [200/500], Train Loss: 2.8200, Val Loss: 3.1134
+Epoch [210/500], Train Loss: 2.7242, Val Loss: 3.0339
+Epoch [220/500], Train Loss: 2.6513, Val Loss: 2.9482
+Epoch [230/500], Train Loss: 2.5706, Val Loss: 2.8776
+Epoch [240/500], Train Loss: 2.5262, Val Loss: 2.8120
+Epoch [250/500], Train Loss: 2.4461, Val Loss: 2.7498
+Epoch [260/500], Train Loss: 2.3862, Val Loss: 2.6985
+Epoch [270/500], Train Loss: 2.3567, Val Loss: 2.6721
+Epoch [280/500], Train Loss: 2.3076, Val Loss: 2.6211
+Epoch [290/500], Train Loss: 2.2505, Val Loss: 2.5690
+Epoch [300/500], Train Loss: 2.2207, Val Loss: 2.5552
+Epoch [310/500], Train Loss: 2.2009, Val Loss: 2.5217
+Epoch [320/500], Train Loss: 2.1445, Val Loss: 2.4830
+Epoch [330/500], Train Loss: 2.1237, Val Loss: 2.4617
+Epoch [340/500], Train Loss: 2.1046, Val Loss: 2.4543
+Epoch [350/500], Train Loss: 2.0947, Val Loss: 2.4315
+Epoch [360/500], Train Loss: 2.0496, Val Loss: 2.4081
+Epoch [370/500], Train Loss: 2.0435, Val Loss: 2.4275
+Epoch [380/500], Train Loss: 2.0245, Val Loss: 2.3823
+Epoch [390/500], Train Loss: 2.0020, Val Loss: 2.3766
+Epoch [400/500], Train Loss: 1.9702, Val Loss: 2.3611
+Epoch [410/500], Train Loss: 1.9600, Val Loss: 2.3485
+Epoch [420/500], Train Loss: 1.9360, Val Loss: 2.3287
+Epoch [430/500], Train Loss: 1.9293, Val Loss: 2.3197
+Epoch [440/500], Train Loss: 1.9108, Val Loss: 2.3063
+Epoch [450/500], Train Loss: 1.9050, Val Loss: 2.2958
+Epoch [460/500], Train Loss: 1.8969, Val Loss: 2.3011
+Epoch [470/500], Train Loss: 1.8827, Val Loss: 2.2912
+Epoch [480/500], Train Loss: 1.8679, Val Loss: 2.2765
+Epoch [490/500], Train Loss: 1.8581, Val Loss: 2.2543
+Epoch [500/500], Train Loss: 1.8573, Val Loss: 2.2534
+Training finished.
+--- Evaluating model for Q_row_norm on Test Set ---
+**************************************************
+*** Final Test SNR for Q_row_norm: 21.33 dB ***
+**************************************************
+
+--- Training for Graph Shift Operator: A_sym_norm ---
+Model Initialized. Learnable parameters (per layer):
+  alpha (initial): 0.5
+  beta (initial): 0.5
+  H shape: torch.Size([200, 6])
+Epoch [10/500], Train Loss: 45.8420, Val Loss: 45.3457
+Epoch [20/500], Train Loss: 24.5855, Val Loss: 24.7597
+Epoch [30/500], Train Loss: 16.5356, Val Loss: 16.8441
+Epoch [40/500], Train Loss: 11.9782, Val Loss: 12.3672
+Epoch [50/500], Train Loss: 9.3880, Val Loss: 9.8097
+Epoch [60/500], Train Loss: 7.7917, Val Loss: 8.2211
+Epoch [70/500], Train Loss: 6.6809, Val Loss: 7.1049
+Epoch [80/500], Train Loss: 5.8910, Val Loss: 6.3160
+Epoch [90/500], Train Loss: 5.2685, Val Loss: 5.7228
+Epoch [100/500], Train Loss: 4.8496, Val Loss: 5.2072
+Epoch [110/500], Train Loss: 4.4458, Val Loss: 4.8451
+Epoch [120/500], Train Loss: 4.1426, Val Loss: 4.5257
+Epoch [130/500], Train Loss: 3.8989, Val Loss: 4.2491
+Epoch [140/500], Train Loss: 3.6897, Val Loss: 4.0347
+Epoch [150/500], Train Loss: 3.4997, Val Loss: 3.8695
+Epoch [160/500], Train Loss: 3.3468, Val Loss: 3.6916
+Epoch [170/500], Train Loss: 3.2188, Val Loss: 3.5478
+Epoch [180/500], Train Loss: 3.0923, Val Loss: 3.4526
+Epoch [190/500], Train Loss: 2.9994, Val Loss: 3.3382
+Epoch [200/500], Train Loss: 2.8878, Val Loss: 3.2801
+Epoch [210/500], Train Loss: 2.8206, Val Loss: 3.1783
+Epoch [220/500], Train Loss: 2.7407, Val Loss: 3.0931
+Epoch [230/500], Train Loss: 2.6588, Val Loss: 3.0439
+Epoch [240/500], Train Loss: 2.5816, Val Loss: 2.9790
+Epoch [250/500], Train Loss: 2.5170, Val Loss: 2.9277
+Epoch [260/500], Train Loss: 2.4763, Val Loss: 2.8775
+Epoch [270/500], Train Loss: 2.4261, Val Loss: 2.8119
+Epoch [280/500], Train Loss: 2.3768, Val Loss: 2.7701
+Epoch [290/500], Train Loss: 2.3335, Val Loss: 2.7479
+Epoch [300/500], Train Loss: 2.2935, Val Loss: 2.6915
+Epoch [310/500], Train Loss: 2.2609, Val Loss: 2.6538
+Epoch [320/500], Train Loss: 2.2337, Val Loss: 2.6202
+Epoch [330/500], Train Loss: 2.2004, Val Loss: 2.5879
+Epoch [340/500], Train Loss: 2.1643, Val Loss: 2.5763
+Epoch [350/500], Train Loss: 2.1369, Val Loss: 2.5364
+Epoch [360/500], Train Loss: 2.1206, Val Loss: 2.5016
+Epoch [370/500], Train Loss: 2.0946, Val Loss: 2.4917
+Epoch [380/500], Train Loss: 2.0732, Val Loss: 2.4555
+Epoch [390/500], Train Loss: 2.0456, Val Loss: 2.4330
+Epoch [400/500], Train Loss: 2.0545, Val Loss: 2.4229
+Epoch [410/500], Train Loss: 2.0252, Val Loss: 2.3960
+Epoch [420/500], Train Loss: 2.0054, Val Loss: 2.3796
+Epoch [430/500], Train Loss: 1.9894, Val Loss: 2.3708
+Epoch [440/500], Train Loss: 1.9575, Val Loss: 2.3586
+Epoch [450/500], Train Loss: 1.9625, Val Loss: 2.3407
+Epoch [460/500], Train Loss: 1.9460, Val Loss: 2.3549
+Epoch [470/500], Train Loss: 1.9214, Val Loss: 2.3246
+Epoch [480/500], Train Loss: 1.9153, Val Loss: 2.2993
+Epoch [490/500], Train Loss: 1.9078, Val Loss: 2.2843
+Epoch [500/500], Train Loss: 1.9128, Val Loss: 2.2868
+Training finished.
+--- Evaluating model for A_sym_norm on Test Set ---
+**************************************************
+*** Final Test SNR for A_sym_norm: 21.17 dB ***
+**************************************************
+
+--- Training for Graph Shift Operator: L_norm ---
+Model Initialized. Learnable parameters (per layer):
+  alpha (initial): 0.5
+  beta (initial): 0.5
+  H shape: torch.Size([200, 6])
+Epoch [10/500], Train Loss: 45.4117, Val Loss: 43.8814
+Epoch [20/500], Train Loss: 24.5797, Val Loss: 24.3211
+Epoch [30/500], Train Loss: 15.8766, Val Loss: 16.0439
+Epoch [40/500], Train Loss: 11.4174, Val Loss: 11.7458
+Epoch [50/500], Train Loss: 8.9349, Val Loss: 9.3188
+Epoch [60/500], Train Loss: 7.4109, Val Loss: 7.8107
+Epoch [70/500], Train Loss: 6.3895, Val Loss: 6.7533
+Epoch [80/500], Train Loss: 5.6569, Val Loss: 5.9941
+Epoch [90/500], Train Loss: 5.1354, Val Loss: 5.4495
+Epoch [100/500], Train Loss: 4.7068, Val Loss: 5.0392
+Epoch [110/500], Train Loss: 4.3855, Val Loss: 4.7014
+Epoch [120/500], Train Loss: 4.1239, Val Loss: 4.4166
+Epoch [130/500], Train Loss: 3.8991, Val Loss: 4.2053
+Epoch [140/500], Train Loss: 3.6978, Val Loss: 3.9968
+Epoch [150/500], Train Loss: 3.5402, Val Loss: 3.8375
+Epoch [160/500], Train Loss: 3.3937, Val Loss: 3.6757
+Epoch [170/500], Train Loss: 3.2710, Val Loss: 3.5426
+Epoch [180/500], Train Loss: 3.1638, Val Loss: 3.4244
+Epoch [190/500], Train Loss: 3.0431, Val Loss: 3.3210
+Epoch [200/500], Train Loss: 2.9438, Val Loss: 3.2272
+Epoch [210/500], Train Loss: 2.8448, Val Loss: 3.1114
+Epoch [220/500], Train Loss: 2.7528, Val Loss: 3.0178
+Epoch [230/500], Train Loss: 2.6642, Val Loss: 2.9493
+Epoch [240/500], Train Loss: 2.5977, Val Loss: 2.8825
+Epoch [250/500], Train Loss: 2.5207, Val Loss: 2.7987
+Epoch [260/500], Train Loss: 2.4499, Val Loss: 2.7374
+Epoch [270/500], Train Loss: 2.3921, Val Loss: 2.6670
+Epoch [280/500], Train Loss: 2.3211, Val Loss: 2.6229
+Epoch [290/500], Train Loss: 2.2870, Val Loss: 2.5899
+Epoch [300/500], Train Loss: 2.2294, Val Loss: 2.5310
+Epoch [310/500], Train Loss: 2.2019, Val Loss: 2.5004
+Epoch [320/500], Train Loss: 2.1688, Val Loss: 2.4640
+Epoch [330/500], Train Loss: 2.1295, Val Loss: 2.4386
+Epoch [340/500], Train Loss: 2.0874, Val Loss: 2.4207
+Epoch [350/500], Train Loss: 2.0739, Val Loss: 2.3976
+Epoch [360/500], Train Loss: 2.0452, Val Loss: 2.3798
+Epoch [370/500], Train Loss: 2.0134, Val Loss: 2.3538
+Epoch [380/500], Train Loss: 1.9988, Val Loss: 2.3420
+Epoch [390/500], Train Loss: 2.0002, Val Loss: 2.3214
+Epoch [400/500], Train Loss: 1.9512, Val Loss: 2.3104
+Epoch [410/500], Train Loss: 1.9652, Val Loss: 2.3216
+Epoch [420/500], Train Loss: 1.9283, Val Loss: 2.2906
+Epoch [430/500], Train Loss: 1.9152, Val Loss: 2.2778
+Epoch [440/500], Train Loss: 1.8969, Val Loss: 2.2742
+Epoch [450/500], Train Loss: 1.8906, Val Loss: 2.2650
+Epoch [460/500], Train Loss: 1.8759, Val Loss: 2.2643
+Epoch [470/500], Train Loss: 1.8677, Val Loss: 2.2352
+Epoch [480/500], Train Loss: 1.8531, Val Loss: 2.2322
+Epoch [490/500], Train Loss: 1.8570, Val Loss: 2.2189
+Epoch [500/500], Train Loss: 1.8377, Val Loss: 2.2122
+Training finished.
+--- Evaluating model for L_norm on Test Set ---
+**************************************************
+*** Final Test SNR for L_norm: 21.30 dB ***
+**************************************************
+--------------------------------------------------
